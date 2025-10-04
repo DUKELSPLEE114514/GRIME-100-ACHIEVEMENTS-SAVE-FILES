@@ -1,0 +1,767 @@
+Mono path[0] = 'D:/STEAM/steamapps/common/GRIME/GRIME_Data/Managed'
+Mono config path = 'D:/STEAM/steamapps/common/GRIME/MonoBleedingEdge/etc'
+[Physics::Module] Initialized MultithreadedJobDispatcher with {0} workers.
+Loading player data from D:/STEAM/steamapps/common/GRIME/GRIME_Data/data.unity3d
+Initialize engine version: 2021.3.30f1 (b4360d7cdac4)
+[Subsystems] Discovering subsystems at path D:/STEAM/steamapps/common/GRIME/GRIME_Data/UnitySubsystems
+GfxDevice: creating device client; threaded=1; jobified=0
+Direct3D:
+    Version:  Direct3D 11.0 [level 11.1]
+    Renderer: NVIDIA GeForce RTX 3050 Laptop GPU (ID=0x25a2)
+    Vendor:   NVIDIA
+    VRAM:     3964 MB
+    Driver:   32.0.15.6607
+Begin MonoManager ReloadAssembly
+- Completed reload, in  0.197 seconds
+<RI> Initializing input.
+New input system (experimental) initialized
+Using XInput
+<RI> Input initialized.
+<RI> Initialized touch support.
+UnloadTime: 6.482100 ms
+Odin Serializer ArchitectureInfo initialization with defaults (all unaligned read/writes disabled).
+Odin Serializer detected whitelisted runtime platform WindowsPlayer and memory read test succeeded; enabling all unaligned memory read/writes.
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Reporter') is missing!
+The referenced script on this Behaviour (Game Object 'Reporter') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+Unloading 5 Unused Serialized files (Serialized files now loaded: 19)
+UnloadTime: 5.011600 ms
+Unloading 3249 unused Assets to reduce memory usage. Loaded Objects now: 12226.
+Total: 31.546000 ms (FindLiveObjects: 0.706400 ms CreateObjectMapping: 0.294600 ms MarkObjects: 8.629000 ms  DeleteObjects: 21.915400 ms)
+
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Couldn't create a Convex Mesh from source mesh "Ametooth_03" within the maximum polygons limit (256). The partial hull will be used. Consider simplifying your mesh.
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object 'Dropdown') is missing!
+The referenced script on this Behaviour (Game Object 'Master Volume Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Music Volume Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Ambience Volume Slider') is missing!
+The referenced script on this Behaviour (Game Object 'UI Restart Button') is missing!
+The referenced script on this Behaviour (Game Object 'Toggle') is missing!
+The referenced script on this Behaviour (Game Object 'Effects Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Vocals Slider') is missing!
+The referenced script on this Behaviour (Game Object 'UI Volume Slider') is missing!
+The referenced script on this Behaviour (Game Object 'Slider') is missing!
+The referenced script on this Behaviour (Game Object 'UI Close Button') is missing!
+The referenced script on this Behaviour (Game Object 'Dropdown') is missing!
+The referenced script on this Behaviour (Game Object 'Toggle') is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+Unloading 3 Unused Serialized files (Serialized files now loaded: 57)
+UnloadTime: 20.961700 ms
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+Unloading 30491 unused Assets to reduce memory usage. Loaded Objects now: 102257.
+Total: 63.273100 ms (FindLiveObjects: 9.277400 ms CreateObjectMapping: 4.495200 ms MarkObjects: 39.413200 ms  DeleteObjects: 10.086900 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Unloading 2 Unused Serialized files (Serialized files now loaded: 54)
+Unloading 206 unused Assets to reduce memory usage. Loaded Objects now: 105439.
+Total: 44.906300 ms (FindLiveObjects: 6.972500 ms CreateObjectMapping: 2.429500 ms MarkObjects: 35.261000 ms  DeleteObjects: 0.242900 ms)
+
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Unknown) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+Coroutine couldn't be started because the the game object 'Breakable_Rock_02 (9)' is inactive!
+0x00007ffe025b26fd (UnityPlayer) UnityMain
+0x00007ffe025b7763 (UnityPlayer) UnityMain
+0x00007ffe025a1785 (UnityPlayer) UnityMain
+0x00007ffe02b689be (UnityPlayer) UnityMain
+0x00007ffe023ab6ba (UnityPlayer) 
+0x00007ffe01e24834 (UnityPlayer) 
+0x000002b4e163750c (Mono JIT Code) (wrapper managed-to-native) UnityEngine.MonoBehaviour:StartCoroutineManaged2 (UnityEngine.MonoBehaviour,System.Collections.IEnumerator)
+0x000002b4e1637203 (Mono JIT Code) UnityEngine.MonoBehaviour:StartCoroutine (System.Collections.IEnumerator)
+0x000002b5487aecbb (Mono JIT Code) PropHandler:Kill (UnityEngine.Vector3,bool,CharacterHandler)
+0x000002b548ae03bb (Mono JIT Code) PropHandler:Kill ()
+0x000002b5f298b019 (Mono JIT Code) UnityEngine.Events.InvokableCall:Invoke ()
+0x000002b4e163e9eb (Mono JIT Code) UnityEngine.Events.UnityEvent:Invoke ()
+0x000002b548ae0313 (Mono JIT Code) ShockwaveThreshold:DidPassThresholdAndActivated (single)
+0x000002b548aafeb3 (Mono JIT Code) ShockwaveEffectHandler:HandleShockwaveThreshold (UnityEngine.Collider,ShockwaveEffectHandler/ShockwaveParameters)
+0x000002b548aaf923 (Mono JIT Code) ShockwaveEffectHandler:TreatColliderNow (int)
+0x000002b548dfd68b (Mono JIT Code) ShockwaveEffectHandler:UpdateFrame ()
+0x000002b5e790a001 (Mono JIT Code) Huey.GRIME.ManagedUpdateHandler:Update ()
+0x000002b4e1c3fec8 (Mono JIT Code) (wrapper runtime-invoke) object:runtime_invoke_void__this__ (object,intptr,intptr,intptr)
+0x00007ffe0141fcf4 (mono-2.0-bdwgc) mono_jit_set_domain
+0x00007ffe0135e794 (mono-2.0-bdwgc) mono_object_get_virtual_method
+0x00007ffe0135e92c (mono-2.0-bdwgc) mono_runtime_invoke
+0x00007ffe023c251d (UnityPlayer) 
+0x00007ffe023af502 (UnityPlayer) 
+0x00007ffe023a5e83 (UnityPlayer) 
+0x00007ffe023a5f5f (UnityPlayer) 
+0x00007ffe020c6290 (UnityPlayer) 
+0x00007ffe0221bbca (UnityPlayer) 
+0x00007ffe0221bc70 (UnityPlayer) 
+0x00007ffe0221e948 (UnityPlayer) 
+0x00007ffe0241b3ba (UnityPlayer) 
+0x00007ffe0241a0eb (UnityPlayer) 
+0x00007ffe0241e8c7 (UnityPlayer) 
+0x00007ffe0242042b (UnityPlayer) UnityMain
+0x00007ff6bf1b11f2 (GRIME) 
+0x00007ffe9707259d (KERNEL32) BaseThreadInitThunk
+0x00007ffe9796af38 (ntdll) RtlUserThreadStart
+
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+Unloading 3 Unused Serialized files (Serialized files now loaded: 67)
+Unloading 25746 unused Assets to reduce memory usage. Loaded Objects now: 113065.
+Total: 67.385300 ms (FindLiveObjects: 10.082900 ms CreateObjectMapping: 3.411300 ms MarkObjects: 36.502100 ms  DeleteObjects: 17.388500 ms)
+
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 67)
+Unloading 21836 unused Assets to reduce memory usage. Loaded Objects now: 113828.
+Total: 56.460000 ms (FindLiveObjects: 9.748000 ms CreateObjectMapping: 3.829200 ms MarkObjects: 25.302600 ms  DeleteObjects: 17.579700 ms)
+
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+The referenced script (Huey.GRIME.SceneParticleGroup) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Scene Carrier') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 54)
+Unloading 15519 unused Assets to reduce memory usage. Loaded Objects now: 108193.
+Total: 47.461200 ms (FindLiveObjects: 8.948300 ms CreateObjectMapping: 3.103400 ms MarkObjects: 22.959200 ms  DeleteObjects: 12.449800 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Attempt to set pitch to a negative value in AudioSource::SetPitch ignored! This is only supported for AudioClips which are stored in an uncompressed format or will be decompressed at load time.
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Statics/Assets/PFB_Lair_Bones_Floor (166)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Statics/Assets/PFB_Lair_Bones_Floor (372)"
+Unloading 1 Unused Serialized files (Serialized files now loaded: 70)
+Unloading 33104 unused Assets to reduce memory usage. Loaded Objects now: 116249.
+Total: 70.465300 ms (FindLiveObjects: 10.045400 ms CreateObjectMapping: 3.607400 ms MarkObjects: 26.891200 ms  DeleteObjects: 29.920800 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 60)
+Unloading 11833 unused Assets to reduce memory usage. Loaded Objects now: 112304.
+Total: 54.326600 ms (FindLiveObjects: 7.733900 ms CreateObjectMapping: 3.455800 ms MarkObjects: 33.579600 ms  DeleteObjects: 9.556900 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 64)
+Unloading 14314 unused Assets to reduce memory usage. Loaded Objects now: 115866.
+Total: 60.856600 ms (FindLiveObjects: 9.832700 ms CreateObjectMapping: 4.000000 ms MarkObjects: 32.340100 ms  DeleteObjects: 14.683200 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 68)
+Unloading 14076 unused Assets to reduce memory usage. Loaded Objects now: 127451.
+Total: 62.449200 ms (FindLiveObjects: 9.041600 ms CreateObjectMapping: 3.375300 ms MarkObjects: 37.555200 ms  DeleteObjects: 12.476700 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 68)
+Unloading 13660 unused Assets to reduce memory usage. Loaded Objects now: 129423.
+Total: 59.329300 ms (FindLiveObjects: 9.119700 ms CreateObjectMapping: 3.769600 ms MarkObjects: 34.713100 ms  DeleteObjects: 11.726200 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 54)
+Unloading 13326 unused Assets to reduce memory usage. Loaded Objects now: 111106.
+Total: 53.477200 ms (FindLiveObjects: 6.477800 ms CreateObjectMapping: 4.837700 ms MarkObjects: 29.930100 ms  DeleteObjects: 12.231200 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (314)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (316)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (318)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (332)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (334)"
+Unloading 1 Unused Serialized files (Serialized files now loaded: 60)
+Unloading 10980 unused Assets to reduce memory usage. Loaded Objects now: 115472.
+Total: 50.351000 ms (FindLiveObjects: 6.912400 ms CreateObjectMapping: 3.307800 ms MarkObjects: 29.862600 ms  DeleteObjects: 10.267700 ms)
+
+The referenced script on this Behaviour (Game Object '<null>') is missing!
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (314)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (316)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (318)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (332)"
+BoxColliders does not support negative scale or size.
+The effective box size has been forced positive and is likely to give unexpected collision geometry.
+If you absolutely need to use negative scaling you can use the convex MeshCollider. Scene hierarchy path "Scene Carrier/Holder/Scene/Statics/Assets/PFB_Lair_Bones_Floor (334)"
+Unloading 1 Unused Serialized files (Serialized files now loaded: 79)
+Unloading 7888 unused Assets to reduce memory usage. Loaded Objects now: 181790.
+Total: 61.066600 ms (FindLiveObjects: 14.093500 ms CreateObjectMapping: 3.141300 ms MarkObjects: 41.434000 ms  DeleteObjects: 2.397500 ms)
+
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script (IsDisabledSwitchFix) on this Behaviour is missing!
+The referenced script on this Behaviour (Game Object 'Reporter') is missing!
+The referenced script on this Behaviour (Game Object 'Reporter') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+The referenced script on this Behaviour (Game Object 'Is Disabled') is missing!
+Unloading 1 Unused Serialized files (Serialized files now loaded: 81)
+UnloadTime: 126.870300 ms
+DontDestroyOnLoad only works for root GameObjects or components on root GameObjects.
+Unloading 6765 unused Assets to reduce memory usage. Loaded Objects now: 51072.
+Total: 72.613400 ms (FindLiveObjects: 4.537300 ms CreateObjectMapping: 3.299000 ms MarkObjects: 42.211300 ms  DeleteObjects: 22.565300 ms)
+
+Setting up 4 worker threads for Enlighten.
+Memory Statistics:
+[ALLOC_TEMP_TLS] TLS Allocator
+  StackAllocators : 
+    [ALLOC_TEMP_MAIN]
+      Peak usage frame count: [2.0 KB-4.0 KB]: 2088 frames, [4.0 KB-8.0 KB]: 1 frames, [8.0 KB-16.0 KB]: 8 frames, [16.0 KB-32.0 KB]: 4594 frames, [32.0 KB-64.0 KB]: 33435 frames, [64.0 KB-128.0 KB]: 209392 frames, [128.0 KB-256.0 KB]: 108462 frames, [256.0 KB-0.5 MB]: 25647 frames, [0.5 MB-1.0 MB]: 68 frames, [1.0 MB-2.0 MB]: 1 frames, [4.0 MB-8.0 MB]: 15 frames
+      Initial Block Size 4.0 MB
+      Current Block Size 8.0 MB
+      Peak Allocated Bytes 8.0 MB
+      Overflow Count 16646
+    [ALLOC_TEMP_Loading.AsyncRead]
+      Initial Block Size 64.0 KB
+      Current Block Size 128.0 KB
+      Peak Allocated Bytes 128.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Loading.PreloadManager]
+      Initial Block Size 256.0 KB
+      Current Block Size 0.5 MB
+      Peak Allocated Bytes 511.9 KB
+      Overflow Count 103259
+    [ALLOC_TEMP_Background Job.Worker 8]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 16.4 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 6]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 0]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 10]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 11.3 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 9]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.4 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 5]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.1 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 14]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 4.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 6]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 16.4 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 4]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 120.9 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 14]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 116.6 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 3]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 13]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 12]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.9 KB
+      Overflow Count 0
+    [ALLOC_TEMP_EnlightenWorker] x 4
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 15]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 1]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 2.8 KB
+      Overflow Count 2
+    [ALLOC_TEMP_Background Job.Worker 2]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 14.5 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 7]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.2 KB
+      Overflow Count 0
+    [ALLOC_TEMP_UnityGfxDeviceWorker]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 22.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_AssetGarbageCollectorHelper] x 15
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 0 B
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 5]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 4.9 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 9]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 13]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.9 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 8]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 7]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 1]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 2]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 3]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.4 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 11]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 9.4 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 10]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 0]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 3.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_HIDInput]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 10.8 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 11]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Job.Worker 12]
+      Initial Block Size 256.0 KB
+      Current Block Size 256.0 KB
+      Peak Allocated Bytes 109.7 KB
+      Overflow Count 0
+    [ALLOC_TEMP_Background Job.Worker 4]
+      Initial Block Size 32.0 KB
+      Current Block Size 32.0 KB
+      Peak Allocated Bytes 4.0 KB
+      Overflow Count 0
+    [ALLOC_TEMP_BatchDeleteObjects]
+      Initial Block Size 64.0 KB
+      Current Block Size 64.0 KB
+      Peak Allocated Bytes 54 B
+      Overflow Count 0
+[ALLOC_DEFAULT] Dual Thread Allocator
+  Peak main deferred allocation count 38161
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 2 Subsections = 2048 buckets. Failed count: 7583883
+        32B: 11 Subsections = 5632 buckets. Failed count: 16215355
+        48B: 26 Subsections = 8874 buckets. Failed count: 68236735
+        64B: 108 Subsections = 27648 buckets. Failed count: 5550903
+        80B: 28 Subsections = 5734 buckets. Failed count: 1082633
+        96B: 60 Subsections = 10240 buckets. Failed count: 928325
+        112B: 15 Subsections = 2194 buckets. Failed count: 3995815
+        128B: 6 Subsections = 768 buckets. Failed count: 2029484
+    [ALLOC_DEFAULT_MAIN]
+      Peak usage frame count: [16.0 MB-32.0 MB]: 2138 frames, [32.0 MB-64.0 MB]: 125056 frames, [64.0 MB-128.0 MB]: 256517 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 7
+      Peak Allocated memory 96.0 MB
+      Peak Large allocation bytes 36.0 MB
+    [ALLOC_DEFAULT_THREAD]
+      Peak usage frame count: [4.0 MB-8.0 MB]: 23 frames, [8.0 MB-16.0 MB]: 56 frames, [16.0 MB-32.0 MB]: 1098 frames, [32.0 MB-64.0 MB]: 818 frames, [64.0 MB-128.0 MB]: 126847 frames, [128.0 MB-256.0 MB]: 254869 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 13
+      Peak Allocated memory 216.9 MB
+      Peak Large allocation bytes 47.7 MB
+[ALLOC_TEMP_JOB_1_FRAME]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_2_FRAMES]
+  Initial Block Size 2.0 MB
+  Used Block Count 1
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_4_FRAMES (JobTemp)]
+  Initial Block Size 2.0 MB
+  Used Block Count 4
+  Overflow Count (too large) 1
+  Overflow Count (full) 0
+[ALLOC_TEMP_JOB_ASYNC (Background)]
+  Initial Block Size 1.0 MB
+  Used Block Count 16
+  Overflow Count (too large) 0
+  Overflow Count (full) 0
+[ALLOC_GFX] Dual Thread Allocator
+  Peak main deferred allocation count 491
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 2 Subsections = 2048 buckets. Failed count: 7583883
+        32B: 11 Subsections = 5632 buckets. Failed count: 16215355
+        48B: 26 Subsections = 8874 buckets. Failed count: 68236735
+        64B: 108 Subsections = 27648 buckets. Failed count: 5550903
+        80B: 28 Subsections = 5734 buckets. Failed count: 1082633
+        96B: 60 Subsections = 10240 buckets. Failed count: 928325
+        112B: 15 Subsections = 2194 buckets. Failed count: 3995815
+        128B: 6 Subsections = 768 buckets. Failed count: 2029484
+    [ALLOC_GFX_MAIN]
+      Peak usage frame count: [4.0 MB-8.0 MB]: 1237 frames, [8.0 MB-16.0 MB]: 39717 frames, [16.0 MB-32.0 MB]: 342757 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 2
+      Peak Allocated memory 27.6 MB
+      Peak Large allocation bytes 0 B
+    [ALLOC_GFX_THREAD]
+      Peak usage frame count: [2.0 MB-4.0 MB]: 110 frames, [4.0 MB-8.0 MB]: 96 frames, [8.0 MB-16.0 MB]: 111 frames, [16.0 MB-32.0 MB]: 229 frames, [32.0 MB-64.0 MB]: 1425 frames, [64.0 MB-128.0 MB]: 772 frames, [128.0 MB-256.0 MB]: 380968 frames
+      Requested Block Size 16.0 MB
+      Peak Block count 10
+      Peak Allocated memory 153.4 MB
+      Peak Large allocation bytes 0 B
+[ALLOC_CACHEOBJECTS] Dual Thread Allocator
+  Peak main deferred allocation count 11397
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 2 Subsections = 2048 buckets. Failed count: 7583883
+        32B: 11 Subsections = 5632 buckets. Failed count: 16215355
+        48B: 26 Subsections = 8874 buckets. Failed count: 68236735
+        64B: 108 Subsections = 27648 buckets. Failed count: 5550903
+        80B: 28 Subsections = 5734 buckets. Failed count: 1082633
+        96B: 60 Subsections = 10240 buckets. Failed count: 928325
+        112B: 15 Subsections = 2194 buckets. Failed count: 3995815
+        128B: 6 Subsections = 768 buckets. Failed count: 2029484
+    [ALLOC_CACHEOBJECTS_MAIN]
+      Peak usage frame count: [64.0 MB-128.0 MB]: 383711 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 12
+      Peak Allocated memory 116.2 MB
+      Peak Large allocation bytes 71.7 MB
+    [ALLOC_CACHEOBJECTS_THREAD]
+      Peak usage frame count: [1.0 MB-2.0 MB]: 2 frames, [2.0 MB-4.0 MB]: 1 frames, [8.0 MB-16.0 MB]: 9 frames, [16.0 MB-32.0 MB]: 7 frames, [32.0 MB-64.0 MB]: 355 frames, [64.0 MB-128.0 MB]: 337 frames, [128.0 MB-256.0 MB]: 1544 frames, [256.0 MB-0.50 GB]: 366359 frames, [0.50 GB-1.00 GB]: 15097 frames
+      Requested Block Size 4.0 MB
+      Peak Block count 206
+      Peak Allocated memory 0.80 GB
+      Peak Large allocation bytes 107.6 MB
+[ALLOC_TYPETREE] Dual Thread Allocator
+  Peak main deferred allocation count 0
+    [ALLOC_BUCKET]
+      Large Block size 4.0 MB
+      Used Block count 1
+      Peak Allocated bytes 4.0 MB
+      Failed Allocations. Bucket layout:
+        16B: 2 Subsections = 2048 buckets. Failed count: 7583883
+        32B: 11 Subsections = 5632 buckets. Failed count: 16215355
+        48B: 26 Subsections = 8874 buckets. Failed count: 68236735
+        64B: 108 Subsections = 27648 buckets. Failed count: 5550903
+        80B: 28 Subsections = 5734 buckets. Failed count: 1082633
+        96B: 60 Subsections = 10240 buckets. Failed count: 928325
+        112B: 15 Subsections = 2194 buckets. Failed count: 3995815
+        128B: 6 Subsections = 768 buckets. Failed count: 2029484
+    [ALLOC_TYPETREE_MAIN]
+      Peak usage frame count: [8.0 KB-16.0 KB]: 2071 frames, [16.0 KB-32.0 KB]: 70 frames, [32.0 KB-64.0 KB]: 381570 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 1
+      Peak Allocated memory 58.5 KB
+      Peak Large allocation bytes 0 B
+    [ALLOC_TYPETREE_THREAD]
+      Peak usage frame count: [4.0 KB-8.0 KB]: 2 frames, [32.0 KB-64.0 KB]: 1 frames, [1.0 MB-2.0 MB]: 9 frames, [2.0 MB-4.0 MB]: 159 frames, [4.0 MB-8.0 MB]: 2333 frames, [8.0 MB-16.0 MB]: 381207 frames
+      Requested Block Size 2.0 MB
+      Peak Block count 6
+      Peak Allocated memory 11.0 MB
+      Peak Large allocation bytes 0 B
